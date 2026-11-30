@@ -4,9 +4,9 @@ A Java console application that plans trips on Toronto's subway network using gr
 
 Built from scratch with **custom implementations** of Dijkstra's algorithm, BFS, DFS, merge sort, quick sort and binary search, on top of a **generic weighted graph**.
 
-![Java](https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk&logoColor=white)
-![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
-![Interface](https://img.shields.io/badge/interface-console-blue)
+[![Java](https://img.shields.io/badge/Java-17%2B-orange?logo=openjdk&logoColor=white)](https://adoptium.net)
+[![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)](#-getting-started)
+[![Interface](https://img.shields.io/badge/interface-console-blue)](#-preview)
 
 ---
 
